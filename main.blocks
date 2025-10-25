@@ -1,0 +1,49 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="4c4q$1]wR?-}azq|UP^p">timer</variable></variables><block type="pxt-on-start" id="nPd5FmKBoVA?E+Ly+*G]" x="180" y="-364"><statement name="HANDLER"><block type="device_show_leds" id="n6S2DBDUObWbOYKSZluJ"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field></block></statement></block><block type="device_forever" id="7o2~ObAOVs90A6k=TeT:" x="476" y="-370"><statement name="HANDLER"><block type="device_pause" id=":*@18~Sw~RBgcqhnq|mg"><value name="pause"><shadow type="timePicker" id="t]{|x+VHi+:l!Aq]B#k,"><field name="ms">1000</field></shadow></value><next><block type="variables_change" id="3nq+Qq0@`m378oaSqUGP"><field name="VAR" id="4c4q$1]wR?-}azq|UP^p">timer</field><value name="VALUE"><shadow type="math_number" id="Yb8IZzs!JjybMa22i2Dz"><field name="NUM">1</field></shadow></value><next><block type="controls_if" id="P!,VWo3o(AEHB(%?*shR"><value name="IF0"><shadow type="logic_boolean" id="[a$5?{x=JEEmcTVGGMio"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="Bx=`*}Ap}!Nfvfa_uJ-|"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="Q1qN41iPz`%)E||V,n1d"><field name="NUM">0</field></shadow><block type="variables_get" id="[:3)ty@Z)FYCqh@HWU+A"><field name="VAR" id="4c4q$1]wR?-}azq|UP^p">timer</field></block></value><value name="B"><shadow type="math_number" id=".hzZZ3w|kVLVufR`BiWq"><field name="NUM">50</field></shadow></value></block></value><statement name="DO0"><block type="basic_show_icon" id="xBm$*hUuF%n67b:2}7a$"><field name="i">IconNames.Sad</field></block></statement><next><block type="controls_if" id="Oj+RV~@mhuQ_FgUj;E(c"><value name="IF0"><shadow type="logic_boolean" id="yFAVAPoKY+A40jLk=)l`"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="C!jNEi@=q{TswVidX+DC"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="wQOQ6/_q2yARFz0XGsGp"><field name="NUM">0</field></shadow><block type="variables_get" id=":]Y/A[(:OfvXy3NMmkL^"><field name="VAR" id="4c4q$1]wR?-}azq|UP^p">timer</field></block></value><value name="B"><shadow type="math_number" id=".haM}zeC.Iyv?rI_!~jF"><field name="NUM">60</field></shadow></value></block></value><statement name="DO0"><block type="basic_show_icon" id="M!)h},CWa$mbYkz5GjZL"><field name="i">IconNames.Asleep</field></block></statement></block></next></block></next></block></next></block></statement></block><block type="input_logo_event" id="T%5;T-RCo|++qEW|yfjd" x="930" y="-293"><field name="action">TouchButtonEvent.Pressed</field><statement name="HANDLER"><block type="variables_set" id="B_URk+~XaC{JM~43pvpE"><field name="VAR" id="4c4q$1]wR?-}azq|UP^p">timer</field><value name="VALUE"><shadow type="math_number" id="ODC#?O@s]a6voEs,}V0_"><field name="NUM">0</field></shadow></value><next><block type="device_show_leds" id="1FEEW0:*p.VTz{mgbU0!"><field name="LEDS">`
+        . . . . # 
+        . . . # . 
+        . # . . # 
+        # . # . . 
+        . # . . .
+        `</field><next><block type="device_pause" id="[`A4OEz2p](a;OyNcEeW"><value name="pause"><shadow type="timePicker" id="=UC]::tBBH^xQKl?C{))"><field name="ms">5000</field></shadow></value><next><block type="device_show_leds" id="EOLI*pJ4%TPR%B6@|6eq"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field></block></next></block></next></block></next></block></statement></block><block type="device_gesture_event" id="i=[(Yv.o`A(UY^U]UBxn" x="1234" y="-260"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="variables_set" id="cW8Otd[~~[rLL0S,:_{r"><field name="VAR" id="4c4q$1]wR?-}azq|UP^p">timer</field><value name="VALUE"><shadow type="math_number" id=":_%jht.GVMgLK]b`[:D3"><field name="NUM">0</field></shadow></value><next><block type="device_show_leds" id="o=1oa:3#0A1nK?u37$MJ"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field></block></next></block></statement></block><block type="device_button_event" id="o+^.@$vD)t0L3B}W2k|j" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="variables_set" id="L7T2#h1Y)=9Y8!bAAXP$"><field name="VAR" id="4c4q$1]wR?-}azq|UP^p">timer</field><value name="VALUE"><shadow type="math_number" id="um(+1JKLD#**aATb+32C"><field name="NUM">0</field></shadow></value><next><block type="controls_repeat_ext" id="6-kl}EV2MX0A~rfe)vOS"><value name="TIMES"><shadow type="math_whole_number" id="?d/`UUQbwTqp.#zyHQ/l"><field name="NUM">5</field></shadow></value><statement name="DO"><block type="device_show_leds" id=";MN+g?oF}zvo@A#`5;E."><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        # . . . # 
+        . # # # .
+        `</field><next><block type="device_pause" id="MbJz+rR)$ft6$duE|ffW"><value name="pause"><shadow type="timePicker" id=";YW`~XtkrPXw0wWvvfob"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="(03FG@un@:BZbchQMdk]"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field></block></next></block></next></block></statement><next><block type="basic_show_icon" id="RF,JW:R[fV6*wl}7!K)Q"><field name="i">IconNames.Happy</field><next><block type="device_pause" id="c/z}haMWJ@6wX:3ea]wJ"><value name="pause"><shadow type="timePicker" id="aR+V]ZvkyG#h~04Aq{iL"><field name="ms">5000</field></shadow></value><next><block type="device_show_leds" id="f+nO}S5G7GpqcCLrU,:c"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="/Omfu@3tG.p2qBAoc||X" x="209" y="161"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="device_pause" id="Fb6=])jOQM!Vt%`TkRsI"><value name="pause"><shadow type="timePicker" id="lsp#$wW0x+WX^o}odpU;"><field name="ms">120000</field></shadow></value><next><block type="device_show_leds" id="65~Gfi,]3iUs@!GH+!Py"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # # # . 
+        . . . . .
+        `</field></block></next></block></statement></block><block type="device_button_event" id="g-RFaF`l3]gQ9d`b$gry" x="904" y="371"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="variables_set" id="Eb=s~yh`07KxZ0Z6y7x{"><field name="VAR" id="4c4q$1]wR?-}azq|UP^p">timer</field><value name="VALUE"><shadow type="math_number" id="m-B(@|}+aT%+]prXmF.w"><field name="NUM">0</field></shadow></value><next><block type="basic_show_icon" id="s?e6$rXldTs2QWN*jC-4"><field name="i">IconNames.Asleep</field></block></next></block></statement></block></xml>
